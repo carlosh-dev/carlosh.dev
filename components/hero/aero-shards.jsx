@@ -982,6 +982,7 @@ export default function AeroShards({
   parallax = 0.5,
   paused = false,
   dpr = 2,
+  maxFps = 30,
   className = '',
   style,
   onError
@@ -1015,7 +1016,8 @@ export default function AeroShards({
     holdToGather,
     parallax: clamp(parallax, 0, 1),
     paused,
-    dpr: Math.max(0.5, dpr)
+    dpr: Math.max(0.5, dpr),
+    maxFps: clamp(maxFps, 1, 240)
   };
   const settingsRef = useRef(settings);
   // Refs só mudam fora do render (react-hooks/refs); o loop lê no próximo quadro.
@@ -2031,6 +2033,10 @@ export default function AeroShards({
           return;
         }
         const s = settingsRef.current;
+        // Teto de quadros: sem ele o campo renderiza ~36 passes por quadro na taxa
+        // do monitor (60–120 Hz) sem nunca ociosar, e a GPU fica saturada. A folga
+        // de 1 ms absorve o jitter do rAF para 60 Hz cair em 30 fps exatos.
+        if (state.last && now - state.last < 1000 / s.maxFps - 1) return;
         const dt = state.last ? Math.min((now - state.last) / 1000, 0.05) : 0;
         state.last = now;
         const reduced = prefersReduced();
