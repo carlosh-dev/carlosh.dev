@@ -17,8 +17,8 @@
         }
     },
     "hero": {
-        "headline": "Front ends that hold up products at <g>scale</g>.",
-        "subheadline": "Software Engineer specialized in <v>React, Next.js and TypeScript</v>. I architect front ends from scratch and take them to production, with <s>Node.js and Ruby on Rails</s> on the back end when the product calls for it.",
+        "headline": "Software that holds up products that <g>scale</g>.",
+        "subheadline": "Software Engineer specialized in <v>React, Next.js and TypeScript</v>. I architect front ends from scratch and take them to production, with <s>Node.js, Golang and Ruby on Rails</s> on the back end when the product calls for it.",
         "ctaPrimary": "See experience",
         "ctaSecondary": "Get in touch",
         "portraitAlt": "Portrait of Carlos Henrique, Software Engineer"
@@ -60,7 +60,7 @@
         "pillars": {
             "frontend": {
                 "title": "Software Architecture & Web Vitals",
-                "description": "Architecture decisions that hold performance up: Server/Client Component boundaries, data and cache modeling with React Query, bundle budgets and control of the re-render cycle \u2014 measured directly in LCP, INP and CLS.",
+                "description": "Architecture decisions that hold performance up: Server/Client Component boundaries, data and cache modeling with React Query, bundle budgets and control of the re-render cycle — measured directly in LCP, INP and CLS.",
                 "tag": "Core Web Vitals 95+"
             },
             "designSystems": {
@@ -98,7 +98,7 @@
                 "subtitle": "Persistence & Speed"
             },
             "testing": {
-                "title": "Testing & Quality",
+                "title": "Testing & Observability",
                 "subtitle": "Code Resilience"
             },
             "practices": {
@@ -117,53 +117,60 @@
             "penzack": {
                 "role": "Frontend Software Engineer",
                 "company": "Penzack",
-                "summary": "I work on the frontend of a production product, optimizing render and load performance, standardizing the component library and corporate Design System, expanding automated test coverage and bringing AI assistants into the code review flow.",
+                "summary": "I work on the frontend of a production product, optimizing render and load performance, expanding automated test coverage, setting up observability with Sentry and PostHog and bringing AI into the development flow with quality gates.",
                 "bullets": {
-                    "0": "<b>50% fewer re-renders</b> with React Query and memoization of critical components.",
-                    "1": "<b>35% improvement in initial page load time</b>, focused on Core Web Vitals and per-route code splitting.",
-                    "2": "Standardized and evolved the component library and corporate Design System in <b>Storybook & TailwindCSS</b>.",
-                    "3": "Raised automated test coverage from <b>50% to 80%</b> with Jest and React Testing Library.",
-                    "4": "<b>25% reduction in average code review time</b> through structured adoption of AI assistants (Claude and GitHub Copilot)."
+                    "0": "<b>50% fewer unnecessary re-renders</b> by refactoring the component architecture with memoization, React Query and cache management.",
+                    "1": "<b>35% faster load time</b> through Web Performance optimizations and async data fetching, improving Core Web Vitals and landing page SEO.",
+                    "2": "Raised test coverage from <b>50% to 80%</b> with Jest, React Testing Library and Playwright (end-to-end), <b>cutting production bugs by 30%</b>.",
+                    "3": "Production observability with <b>Sentry and PostHog</b>, with error monitoring and product analytics to find and fix failures faster.",
+                    "4": "<b>25% less code review time</b> by bringing Claude and Codex into the team flow, with quality gates for AI-generated code.",
+                    "5": "Standardized components through a Design System documented in <b>Storybook & TailwindCSS</b>, speeding up feature delivery."
                 }
             },
             "kirvano": {
-                "role": "Frontend Software Engineer",
+                "role": "Fullstack Software Engineer",
                 "company": "Kirvano",
-                "summary": "I built the platform's frontend ecosystem from scratch and sustained its growth to over 100,000 active customers, creating the company's first centralized Design System and the automated test suite that cut post-deploy regressions.",
+                "summary": "I worked end to end on the platform: architected the frontend from scratch and maintained REST APIs in Node.js/Express.js and Golang, supporting production while the platform scaled to 100,000 customers.",
                 "bullets": {
-                    "0": "<b>Built the frontend from scratch</b>, keeping up as the platform grew from 0 to <b>80,000 users in 18 months</b> and then past <b>100,000 active customers</b>.",
-                    "1": "Created and documented the company's first <b>centralized Design System</b>, in Storybook.",
-                    "2": "Built the test suite with Jest and RTL from 0% to 70% coverage, driving a <b>40% reduction in post-deploy regressions</b>."
+                    "0": "<b>Architected the frontend from scratch</b>, with structure and patterns that supported growth to <b>80,000 users in 18 months</b> and then <b>100,000 customers</b> without a proportional rise in incidents.",
+                    "1": "Built and maintained <b>REST APIs in Express.js and Golang</b> consumed by the frontend, delivering features end to end.",
+                    "2": "Production support for the <b>Node.js and Golang</b> backend codebase: handling incidents, fixing bugs and keeping the platform stable.",
+                    "3": "Raised test coverage from 0% to 70% with Jest and RTL, driving a <b>40% reduction in regressions</b> in the first 6 months.",
+                    "4": "Defined and documented the <b>Design System</b> in Storybook, standardizing visuals and component reuse."
                 }
             },
             "cloudfox": {
-                "role": "Frontend Developer",
+                "role": "Fullstack Developer",
                 "company": "Cloudfox",
-                "summary": "I built and shipped the custom checkout module that raised the purchase completion rate, and maintained and refactored the internal admin systems in a distributed architecture, working in agile squads with weekly delivery.",
+                "summary": "I built the custom checkout for the main platform, which raised the purchase completion rate, and maintained legacy code and the internal admin system in PHP/Laravel while building new features in React.",
                 "bullets": {
-                    "0": "Built and shipped a custom checkout module with fast micro-interactions, driving <b>+35% purchase completion rate</b>.",
-                    "1": "Maintained and refactored internal admin systems in a distributed architecture.",
-                    "2": "Worked in cross-functional squads shipping weekly."
+                    "0": "Built the <b>custom checkout</b> for the main platform, a critical conversion component, contributing to <b>+35% purchase completion rate</b>.",
+                    "1": "Maintained legacy <b>PHP and Laravel</b> code with a frontend focus, fixing bugs and evolving interfaces with jQuery, HTML and CSS.",
+                    "2": "Maintained and improved the internal admin system in PHP/Laravel, keeping it stable and supporting business operations.",
+                    "3": "Built new features in <b>React.js</b> for the continuous evolution of the products."
                 }
             },
             "laager": {
                 "role": "Full Stack Software Engineer",
                 "company": "LAAGER Tecnologias Sustentáveis",
-                "summary": "I worked full stack in Ruby on Rails, implementing a cache-aside pattern with Redis to cut API call time, a logistics optimization engine integrated with Google Maps APIs and asynchronous background job processing with Sidekiq, with automated testing in RSpec.",
+                "summary": "I worked full stack in Ruby on Rails and PostgreSQL, implementing cache-aside to cut API call time, async processing with Sidekiq and Redis, a logistics optimization engine integrated with Google Maps APIs and automated tests in RSpec.",
                 "bullets": {
-                    "0": "<b>90% reduction in API call time</b> via a cache-aside pattern implemented with Ruby on Rails and Redis.",
-                    "1": "Developed a logistics optimization engine integrated with Google Maps APIs, cutting <b>travel time by 40%</b> on field routes.",
-                    "2": "Managed asynchronous background jobs with Sidekiq and automated testing with RSpec."
+                    "0": "<b>90% reduction in API call time</b> with cache-aside and controlled invalidation in Ruby on Rails, lowering database load in production.",
+                    "1": "Logistics optimization integrated with Google Maps APIs (Geocoding, Distance Matrix and Directions), cutting <b>travel time by 40%</b>.",
+                    "2": "Asynchronous processing with <b>Sidekiq and Redis</b> for background tasks and routines.",
+                    "3": "Built the strategic operations dashboard and integrated third-party APIs.",
+                    "4": "Wrote and maintained automated tests with <b>RSpec</b>."
                 }
             },
             "elaw": {
-                "role": "Data / BI Analyst",
+                "role": "Data Analyst",
                 "company": "Elaw Tecnologia S.A.",
-                "summary": "I provided technical Business Intelligence consulting, structuring executive analytics dashboards, handling data ingestion, modeling and indexing with Elasticsearch, Kibana and Oracle, and automating the processing of enterprise client spreadsheets in PHP.",
+                "summary": "I worked as a Business Intelligence consultant across the full cycle of analytics solutions, from requirements and data preparation to dashboard delivery, and automated client spreadsheet processing in PHP.",
                 "bullets": {
-                    "0": "Technical consulting on Business Intelligence and structuring of executive analytics dashboards.",
-                    "1": "Data ingestion, modeling and indexing with Elasticsearch, Kibana and Oracle databases.",
-                    "2": "PHP automation scripts for processing complex enterprise client spreadsheets."
+                    "0": "Business Intelligence consulting: gathering requirements and building strategic KPI dashboards.",
+                    "1": "Data processing, integration and analysis with Elasticsearch, Kibana, StreamSets and Oracle SQL Developer.",
+                    "2": "Structured data ingestion through FTP servers and system integrations.",
+                    "3": "PHP application to automate sending and processing client spreadsheets, reducing manual work."
                 }
             }
         }
@@ -174,7 +181,10 @@
         "description": "Bachelor's in Computer Science and a technical degree in programming.",
         "languagesTitle": "Language Proficiency",
         "languages": {
-            "portuguese": { "name": "Portuguese", "level": "Native" },
+            "portuguese": {
+                "name": "Portuguese",
+                "level": "Native"
+            },
             "english": {
                 "name": "English",
                 "level": "Intermediate / Technical (B1-B2)",
@@ -227,8 +237,14 @@
         "description": "If you need someone to architect a new product or scale an existing SaaS stack, send me a message.",
         "responseTime": "Average response in under 24 business hours.",
         "channels": {
-            "email": { "label": "Direct Email", "value": "Send a Message" },
-            "linkedin": { "label": "Networking", "value": "LinkedIn Profile" },
+            "email": {
+                "label": "Direct Email",
+                "value": "Send a Message"
+            },
+            "linkedin": {
+                "label": "Networking",
+                "value": "LinkedIn Profile"
+            },
             "github": {
                 "label": "Repositories",
                 "value": "GitHub"
