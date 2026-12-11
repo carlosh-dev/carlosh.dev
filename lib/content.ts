@@ -190,6 +190,8 @@ export const skillCategories: SkillCategory[] = [
             { name: 'Third-party API Integration' },
             { name: 'WebSockets (Socket.io / Pusher)' },
             { name: 'Background Jobs (BullMQ / Sidekiq)' },
+            { name: 'RabbitMQ' },
+            { name: 'AWS (ECS, Lambda, API Gateway, S3, CloudFront)' },
         ],
     },
     {
@@ -201,6 +203,8 @@ export const skillCategories: SkillCategory[] = [
             { name: 'MySQL' },
             { name: 'Redis (Cache-aside)' },
             { name: 'MongoDB' },
+            { name: 'DynamoDB' },
+            { name: 'RDS Aurora' },
             { name: 'Elasticsearch' },
         ],
     },
@@ -225,6 +229,8 @@ export const skillCategories: SkillCategory[] = [
         skills: [
             { name: 'Claude & Codex' },
             { name: 'LLM Integration' },
+            { name: 'Spec Driven Development' },
+            { name: 'MCP' },
             { name: 'Design Systems Architecture' },
             { name: 'Design Patterns' },
             { name: 'Code Review' },
@@ -254,11 +260,11 @@ export type Role = {
 
 export const experience: Role[] = [
     {
-        id: 'penzack',
+        id: 'hash',
         accent: 'accent',
         start: '09/2024',
         end: null,
-        bulletCount: 6,
+        bulletCount: 9,
         stack: [
             'React',
             'Next.js',
@@ -278,7 +284,7 @@ export const experience: Role[] = [
         id: 'kirvano',
         accent: 'neutral',
         start: '12/2022',
-        end: '09/2024',
+        end: '01/2025',
         bulletCount: 5,
         stack: [
             'React',
@@ -292,6 +298,8 @@ export const experience: Role[] = [
             'Node.js',
             'Express.js',
             'Golang',
+            'AWS',
+            'RabbitMQ',
         ],
     },
     {
@@ -406,7 +414,15 @@ export const projects: Project[] = [
         stack: {
             frontend: ['Next.js', 'React', 'TypeScript', 'TailwindCSS'],
             // Na ordem do caminho de uma requisição, não na de digitação.
-            backend: ['Node.js', 'Express.js', 'PostgreSQL', 'Redis', 'Nginx'],
+            backend: [
+                'Node.js',
+                'Express.js',
+                'BullMQ',
+                'PostgreSQL',
+                'Redis',
+                'Nginx',
+            ],
+            native: ['React Native', 'Expo'],
         },
     },
     {

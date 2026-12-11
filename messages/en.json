@@ -31,9 +31,8 @@
                 "description": "Shipping software in production"
             },
             "scale": {
-                "value": "80k+",
-                "suffix": "/ 100k",
-                "description": "Users on the platform"
+                "value": "100k",
+                "description": "Users on the platform in 12 months"
             },
             "performance": {
                 "value": "-50%",
@@ -114,17 +113,20 @@
         "present": "Present",
         "currentBadge": "CURRENT",
         "roles": {
-            "penzack": {
-                "role": "Frontend Software Engineer",
-                "company": "Penzack",
+            "hash": {
+                "role": "Senior Frontend Engineer",
+                "company": "Hash",
                 "summary": "I work on the frontend of a production product, optimizing render and load performance, expanding automated test coverage, setting up observability with Sentry and PostHog and bringing AI into the development flow with quality gates.",
                 "bullets": {
-                    "0": "<b>50% fewer unnecessary re-renders</b> by refactoring the component architecture with memoization, React Query and cache management.",
-                    "1": "<b>35% faster load time</b> through Web Performance optimizations and async data fetching, improving Core Web Vitals and landing page SEO.",
-                    "2": "Raised test coverage from <b>50% to 80%</b> with Jest, React Testing Library and Playwright (end-to-end), <b>cutting production bugs by 30%</b>.",
-                    "3": "Production observability with <b>Sentry and PostHog</b>, with error monitoring and product analytics to find and fix failures faster.",
-                    "4": "<b>25% less code review time</b> by bringing Claude and Codex into the team flow, with quality gates for AI-generated code.",
-                    "5": "Standardized components through a Design System documented in <b>Storybook & TailwindCSS</b>, speeding up feature delivery."
+                    "0": "Led performance work on the main page (trading chart), <b>cutting RAM usage from ~1GB to ~190MB</b> and eliminating memory leaks in long sessions.",
+                    "1": "<b>~70% fewer re-renders</b> in the chart component, making real-time WebSocket data updates smoother.",
+                    "2": "<b>50% fewer unnecessary re-renders</b> by refactoring the component architecture with memoization, React Query and cache management.",
+                    "3": "<b>35% faster load time</b> through Web Performance optimizations and async data fetching, improving Core Web Vitals and landing page SEO.",
+                    "4": "Raised test coverage from <b>50% to 80%</b> with Jest, React Testing Library and Playwright (end-to-end), <b>cutting production bugs by 30%</b>.",
+                    "5": "Production observability with <b>Sentry and PostHog</b>, with error monitoring and product analytics to find and fix failures faster.",
+                    "6": "<b>25% less code review time</b> by bringing Claude and Codex into the team flow, with quality gates for AI-generated code.",
+                    "7": "Standardized components through a Design System documented in <b>Storybook & TailwindCSS</b>, speeding up feature delivery.",
+                    "8": "<b>Spec Driven Development</b> with coding agents integrated via MCP with Jira, Confluence, Context7 and Pencil."
                 }
             },
             "kirvano": {
@@ -132,7 +134,7 @@
                 "company": "Kirvano",
                 "summary": "I worked end to end on the platform: architected the frontend from scratch and maintained REST APIs in Node.js/Express.js and Golang, supporting production while the platform scaled to 100,000 customers.",
                 "bullets": {
-                    "0": "<b>Architected the frontend from scratch</b>, with structure and patterns that supported growth to <b>80,000 users in 18 months</b> and then <b>100,000 customers</b> without a proportional rise in incidents.",
+                    "0": "<b>Architected the frontend from scratch</b> and worked on the backend, with structure and patterns that supported growth to <b>100,000 users in 12 months</b> without a proportional rise in incidents.",
                     "1": "Built and maintained <b>REST APIs in Express.js and Golang</b> consumed by the frontend, delivering features end to end.",
                     "2": "Production support for the <b>Node.js and Golang</b> backend codebase: handling incidents, fixing bugs and keeping the platform stable.",
                     "3": "Raised test coverage from 0% to 70% with Jest and RTL, driving a <b>40% reduction in regressions</b> in the first 6 months.",
@@ -207,7 +209,7 @@
     "projects": {
         "eyebrow": "05 // Projects",
         "title": "Products of my own, from web to desktop.",
-        "description": "Beyond the work I do on other people's products, I keep projects of my own — a web product in production and an open source macOS app.",
+        "description": "Beyond the work I do on other people's products, I keep projects of my own — a web and mobile product in production and an open source macOS app.",
         "liveBadge": "Live",
         "openSourceBadge": "Open source",
         "audienceLabel": "Built for",
@@ -217,9 +219,9 @@
         "items": {
             "planus": {
                 "name": "Planus",
-                "role": "Solo project",
+                "role": "Solo project · web + mobile",
                 "audience": "Couples and families who share the bills",
-                "description": "Planus is a financial platform for couples and families who share the bills. Instead of recording what has already been spent, it projects the months ahead: recurring bills and expected expenses become a monthly forecast, the budget is set together by category, and comparing forecast against budget shows in advance whether the month closes in the black or in the red — enough to decide on a trip or a deposit knowing the impact before committing to it.",
+                "description": "Planus is a financial platform for couples and families who share the bills. Instead of recording what has already been spent, it projects the months ahead: recurring bills and expected expenses become a monthly forecast, the budget is set together by category, and comparing forecast against budget shows in advance whether the month closes in the black or in the red — enough to decide on a trip or a deposit knowing the impact before committing to it. I built the API, the web app and the native app on my own, with bank statement imports classified by LLMs and recurring entries generated by idempotent jobs.",
                 "cta": "Visit Planus"
             },
             "toNotch": {

@@ -31,9 +31,8 @@
                 "description": "Trabalhando com software em produção"
             },
             "scale": {
-                "value": "80k+",
-                "suffix": "/ 100k",
-                "description": "Usuários na plataforma"
+                "value": "100k",
+                "description": "Usuários na plataforma em 12 meses"
             },
             "performance": {
                 "value": "-50%",
@@ -114,17 +113,20 @@
         "present": "Presente",
         "currentBadge": "ATUAL",
         "roles": {
-            "penzack": {
-                "role": "Frontend Software Engineer",
-                "company": "Penzack",
+            "hash": {
+                "role": "Senior Frontend Engineer",
+                "company": "Hash",
                 "summary": "Atuo no frontend de um produto em produção otimizando performance de renderização e de carregamento, ampliando a cobertura de testes automatizados, implementando observabilidade com Sentry e PostHog e incorporando IA ao fluxo de desenvolvimento com quality gates.",
                 "bullets": {
-                    "0": "<b>Redução de 50% em re-renderizações</b> desnecessárias ao refatorar a arquitetura de componentes com memoização, React Query e gestão de cache.",
-                    "1": "<b>Melhoria de 35% no tempo de carregamento</b> com otimizações de Web Performance e data fetching assíncrono, elevando as métricas de Core Web Vitals e o SEO da landing page.",
-                    "2": "Cobertura de testes de <b>50% para 80%</b> com Jest, React Testing Library e Playwright (end-to-end), <b>reduzindo em 30% os bugs em produção</b>.",
-                    "3": "Observabilidade em produção com <b>Sentry e PostHog</b>, com monitoramento de erros e analytics de produto para identificar e corrigir falhas mais rápido.",
-                    "4": "<b>Redução de 25% no tempo de code review</b> integrando Claude e Codex ao fluxo da equipe, com quality gates para o código gerado por IA.",
-                    "5": "Padronização de componentes via Design System documentado em <b>Storybook & TailwindCSS</b>, acelerando a entrega de novas funcionalidades."
+                    "0": "Liderei a otimização de performance da página principal (gráfico de trade), <b>reduzindo o consumo de RAM de ~1GB para ~190MB</b> e eliminando memory leaks em sessões prolongadas.",
+                    "1": "<b>Redução de ~70% nas re-renderizações</b> do componente de gráfico, com atualização de dados em tempo real via WebSocket mais fluida.",
+                    "2": "<b>Redução de 50% em re-renderizações</b> desnecessárias ao refatorar a arquitetura de componentes com memoização, React Query e gestão de cache.",
+                    "3": "<b>Melhoria de 35% no tempo de carregamento</b> com otimizações de Web Performance e data fetching assíncrono, elevando as métricas de Core Web Vitals e o SEO da landing page.",
+                    "4": "Cobertura de testes de <b>50% para 80%</b> com Jest, React Testing Library e Playwright (end-to-end), <b>reduzindo em 30% os bugs em produção</b>.",
+                    "5": "Observabilidade em produção com <b>Sentry e PostHog</b>, com monitoramento de erros e analytics de produto para identificar e corrigir falhas mais rápido.",
+                    "6": "<b>Redução de 25% no tempo de code review</b> integrando Claude e Codex ao fluxo da equipe, com quality gates para o código gerado por IA.",
+                    "7": "Padronização de componentes via Design System documentado em <b>Storybook & TailwindCSS</b>, acelerando a entrega de novas funcionalidades.",
+                    "8": "Desenvolvimento orientado por especificação (<b>Spec Driven Development</b>) com agentes de código integrados via MCP a Jira, Confluence, Context7 e Pencil."
                 }
             },
             "kirvano": {
@@ -132,7 +134,7 @@
                 "company": "Kirvano",
                 "summary": "Atuei de ponta a ponta na plataforma: arquitetei o frontend do zero e mantive APIs REST em Node.js/Express.js e Golang, sustentando a operação em produção enquanto a plataforma escalava para 100.000 clientes.",
                 "bullets": {
-                    "0": "<b>Frontend arquitetado do zero</b>, com estrutura e padrões que sustentaram o crescimento para <b>80.000 usuários em 18 meses</b> e depois para <b>100.000 clientes</b> sem aumento proporcional de incidentes.",
+                    "0": "<b>Frontend arquitetado do zero</b> e atuação no backend, com estrutura e padrões que sustentaram o crescimento para <b>100.000 usuários em 12 meses</b> sem aumento proporcional de incidentes.",
                     "1": "Desenvolvimento e manutenção de <b>APIs REST em Express.js e Golang</b> consumidas pelo frontend, na entrega de funcionalidades de ponta a ponta.",
                     "2": "Sustentação em produção da code base backend em <b>Node.js e Golang</b>: atendimento a incidentes, correção de bugs e estabilidade da plataforma.",
                     "3": "Cobertura de testes de 0% para 70% com Jest e RTL, gerando <b>redução de 40% em regressões</b> nos primeiros 6 meses de produto.",
@@ -207,7 +209,7 @@
     "projects": {
         "eyebrow": "05 // Projetos",
         "title": "Produtos autorais, do web ao desktop.",
-        "description": "Fora do trabalho em produto de terceiros, mantenho projetos próprios — um produto web no ar e um app open source para macOS.",
+        "description": "Fora do trabalho em produto de terceiros, mantenho projetos próprios — um produto web e mobile no ar e um app open source para macOS.",
         "liveBadge": "No ar",
         "openSourceBadge": "Open source",
         "audienceLabel": "Para quem",
@@ -217,9 +219,9 @@
         "items": {
             "planus": {
                 "name": "Planus",
-                "role": "Projeto autoral",
+                "role": "Projeto autoral · web + mobile",
                 "audience": "Casais e famílias que dividem as contas",
-                "description": "O Planus é uma plataforma financeira para casais e famílias que dividem as contas. Em vez de registrar o que já foi gasto, ele projeta os próximos meses: contas recorrentes e despesas previstas viram uma previsão mensal, o orçamento é definido em conjunto por categoria, e a comparação entre previsto e orçado mostra com antecedência onde o mês fecha no azul ou no vermelho — o bastante para decidir uma viagem ou uma reserva sabendo o impacto antes de assumi-la.",
+                "description": "O Planus é uma plataforma financeira para casais e famílias que dividem as contas. Em vez de registrar o que já foi gasto, ele projeta os próximos meses: contas recorrentes e despesas previstas viram uma previsão mensal, o orçamento é definido em conjunto por categoria, e a comparação entre previsto e orçado mostra com antecedência onde o mês fecha no azul ou no vermelho — o bastante para decidir uma viagem ou uma reserva sabendo o impacto antes de assumi-la. Desenvolvi sozinho a API, a aplicação web e o app nativo, com importação de extratos bancários classificada por LLMs e lançamentos recorrentes gerados por jobs idempotentes.",
                 "cta": "Visitar o Planus"
             },
             "toNotch": {

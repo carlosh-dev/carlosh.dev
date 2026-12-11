@@ -48,7 +48,7 @@ Two supporting differentiators: he builds and governs Design Systems from scratc
 ## Evidence on Hand
 
 **Confirmed real:**
-- The employment record: Penzack (09/2024 → present), Kirvano (12/2022 – 09/2024), Cloudfox (06/2021 – 11/2022), LAAGER Tecnologias Sustentáveis (12/2020 – 06/2021), Elaw Tecnologia S.A. (02/2019 – 08/2020).
+- The employment record: Hash (09/2024 → present), Kirvano (12/2022 – 01/2025), Cloudfox (06/2021 – 11/2022), LAAGER Tecnologias Sustentáveis (12/2020 – 06/2021), Elaw Tecnologia S.A. (02/2019 – 08/2020).
 - The impact metrics currently in `messages/*.json` — 5+ years, 80k+/100k users, −50% re-renders, 80% test coverage, −90% API latency, −35% load time, +35% checkout completion, −40% route travel time, −25% code review time.
 - Education: BSc Computer Science, UNIP (2018–2022); Technical Degree in Programming, SENAI São Caetano do Sul (2015–2016). Languages: Portuguese native, English intermediate/technical (B1–B2).
 - Contact channels, all real and publishable: `contato@carlosh.dev`, `linkedin.com/in/carlosh-dev`, `github.com/carlosh-dev`, and WhatsApp.
@@ -57,7 +57,7 @@ Two supporting differentiators: he builds and governs Design Systems from scratc
 
 **Explicitly absent — never fabricate:**
 - No public GitHub repositories or code samples to feature as work.
-- No publicly linkable live products from Penzack, Kirvano, or Cloudfox.
+- No publicly linkable live products from Hash, Kirvano, or Cloudfox.
 - No testimonials, recommendations, quotes, references, client logos, press, awards, or case studies.
 - No certifications, benchmark scores, or Lighthouse/Core Web Vitals results for this site itself beyond what the copy already claims about past work.
 
